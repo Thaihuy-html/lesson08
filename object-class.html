@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Object, class</title>
+  </head>
+  <body>
+    <script>
+      class car {
+        id;
+        name;
+        color;
+        capacity;
+
+        constructor(id, name, color, capacity) {
+          this.id = id;
+          this.name = name;
+          this.color = color;
+          this.capacity = capacity;
+        }
+        setName(name) {
+          this.name = name;
+        }
+      }
+
+      let car1 = new car(1, "Merc", "Green", 4);
+      let car2 = new car(2, "BMW", "Blue", 4);
+      let car3 = new car(3, "Audi", "orange", 4);
+
+      console.log(car1.name);
+      car1.setName("Mercedes");
+      console.log(car1.name);
+    </script>
+  </body>
+</html>
